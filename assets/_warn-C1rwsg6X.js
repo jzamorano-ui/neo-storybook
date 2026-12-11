@@ -1,0 +1,1 @@
+import{r as a}from"./index-D7gP2GKN.js";const c=a.createContext(void 0);function l(){return a.useContext(c)}const d=t=>{},o=t=>!!t&&(!!t["aria-label"]||!!t["aria-labelledby"]),m=(t,r)=>r.split(".").reduce((n,e)=>n==null?n:n[e],t),p=(t,r,n={},e=[])=>r!=null&&String(r).trim()!==""||o(n)||e.some(s=>o(m(n,s)));export{c as F,p as h,l as u,d as w};
